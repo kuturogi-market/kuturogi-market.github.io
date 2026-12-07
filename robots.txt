@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuturogi-market.github.io/sitemap.xml
